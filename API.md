@@ -45,13 +45,13 @@ NextDay 非官方 Web API 使用帮助
 `20140406`：被请求数据的日期  
 `colors`：底部日期框背景色  
 `images`：所有图片地址  
-`text`：comment1为应用第一行文本，comment2为应用第二行文本  
+`text`：`comment1` 为应用第一行文本，`comment2` 为应用第二行文本  
 `event`：节气或节日，如果没有则返回空  
 `music`：`name` 和 `artist` 分别为歌曲名称和演唱者，`url` 为歌曲地址，`nitingCode` 是当歌曲在你听音乐库中存在时的识别代码  
 `modifiedAt`：数据修改时间，为UTC时间  
 
 ### 请求说明
-* 当music中的url不存在时，需要向以下地址发出GET请求：  
+* 当 `music` 中的 `url` 不存在时，需要向以下地址发出 `GET` 请求：  
   `http://www.niting.com/iphone.do?method=getMusicUrlByCode&musiccode=nitingCode`  
   将 `nitingCode` 换成获得的 nitingCode  
   返回数据中的 `dc_musicurl` 即为音乐地址  
