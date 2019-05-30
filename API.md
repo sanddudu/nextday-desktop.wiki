@@ -23,6 +23,7 @@ NextDay 非官方 Web API 使用帮助
   `http://www.niting.com/iphone.do?method=getMusicUrlByCode&musiccode=nitingCode`  
   将 `nitingCode` 换成获得的 nitingCode  
   返回数据中的 `dc_musicurl` 即为音乐地址  
+* 当 `video` 中的 `url` 不存在时，说明当天并没有视频，请处理这种异常
 * ~~`{img}` 应该被替换为：http://nextday-pic.b0.upaiyun.com/~~  
   ~~`{music}` 应该被替换为：http://nextday-file.b0.upaiyun.com/~~  
   ~~`{video}` 应该被替换为：http://nextday-file.b0.upaiyun.com/~~
