@@ -27,9 +27,9 @@ NextDay 非官方 Web API 使用帮助
   ~~`{music}` 应该被替换为：http://nextday-file.b0.upaiyun.com/~~  
   ~~`{video}` 应该被替换为：http://nextday-file.b0.upaiyun.com/~~
 * 随着又拍云停止测试域名解析，地址发生了变动  
-  `{img}` 应该被替换为：http://upimg.nxmix.com/  
-  `{music}` 应该被替换为：http://upfile.nxmix.com/  
-  `{video}` 应该被替换为：http://upfile.nxmix.com/
+  `{img}` 应该被替换为：https://upimg.nxmix.com/  
+  `{music}` 应该被替换为：https://upfile.nxmix.com/  
+  `{video}` 应该被替换为：https://upfile.nxmix.com/
 
 ### 接口说明
 * 普通接口架设在 Github Page ，为静态接口，理论上无请求限制，可以访问之前的信息（最早到2011年12月29日）。
